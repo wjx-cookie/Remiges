@@ -1,0 +1,12 @@
+.gradle/
+build/
+common/build/
+fabric/build/
+neoforge/build/
+run/
+runs/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.log

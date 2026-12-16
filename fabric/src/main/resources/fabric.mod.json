@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "remiges",
+  "version": "${version}",
+  "name": "Remiges",
+  "description": "Handcrafted feather wings: a feather loom with hands-on steps, and flight you actually operate.",
+  "authors": [
+    "wjx-cookie"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.remiges.fabric.RemigesFabric"
+    ],
+    "client": [
+      "dev.remiges.fabric.client.RemigesFabricClient"
+    ]
+  },
+  "mixins": [
+    "remiges.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.11",
+    "fabric-api": "*"
+  }
+}
