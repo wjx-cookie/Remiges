@@ -10,7 +10,3 @@ runs/
 .vscode/
 .DS_Store
 *.log
-
-# CI / release artifacts
-/release/*.jar
-/artifacts/
