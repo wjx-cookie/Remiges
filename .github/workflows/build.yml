@@ -71,4 +71,4 @@ jobs:
         with:
           name: remiges-jars
           path: artifacts/
-          retention-days: 1
+          retention-days: 30
